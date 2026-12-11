@@ -1,4 +1,4 @@
-:root { --accent: #c4a7ff; }
+/* Monochrome: colours come from base.css (light + dark). */
 
 .counter, .traits { margin: -.4rem 0 .9rem; font-family: var(--mono); font-size: .78rem; }
 .sliders { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
@@ -8,22 +8,22 @@
 .section-title.first { margin-top: 0; }
 
 .library { display: grid; gap: .8rem; }
-.item { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
-.item--playing { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); }
+.item { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.item--playing { border: 2px solid var(--text); }
 .item__head { display: flex; align-items: center; gap: .9rem; padding: .85rem 1rem; cursor: pointer; }
 .item__title { flex: 1; min-width: 0; }
 .item__title h3 { margin: 0; font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .item__title p { margin: .1rem 0 0; font-family: var(--mono); font-size: .75rem; }
 .duration { color: var(--muted); font-size: .9rem; }
 .play { flex: none; width: 2.6rem; height: 2.6rem; border-radius: 50%; border: 0; background: var(--accent); color: var(--accent-ink); font-size: .95rem; cursor: pointer; }
-.progress { height: 4px; background: var(--panel-2); cursor: pointer; }
+.progress { height: 4px; background: var(--g1); cursor: pointer; }
 .progress span { display: block; height: 100%; width: 0; background: var(--accent); transition: width .2s linear; }
 .item__body { display: none; padding: .9rem 1rem 1rem; border-top: 1px solid var(--line); }
 .item--open .item__body { display: block; }
 .cues { max-height: 15rem; overflow: auto; margin-bottom: .9rem; padding-right: .3rem; }
 .excerpt { margin: 0; color: var(--muted); line-height: 1.6; }
-.cue { display: grid; grid-template-columns: 3.2rem 1fr; gap: .6rem; margin: 0; padding: .3rem .5rem; border-radius: 3px; color: var(--muted); line-height: 1.5; }
+.cue { display: grid; grid-template-columns: 3.2rem 1fr; gap: .6rem; margin: 0; padding: .3rem .5rem; border-radius: 8px; color: var(--muted); line-height: 1.5; }
 .cue__time { font-size: .75rem; padding-top: .15rem; }
-.cue--now { background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--text); }
+.cue--now { background: var(--surface-2); color: var(--text); font-weight: 500; box-shadow: inset 3px 0 0 var(--text); }
 @media (max-width: 40rem) { .sliders { grid-template-columns: 1fr; } }
 .row--voice > :first-child { flex: 1.6; }
